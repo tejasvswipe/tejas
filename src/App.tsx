@@ -1,3 +1,4 @@
+import Lamp from "./Lamp";
 import { Home, Projects, Project, Research } from "./Notebooks";
 import { useEffect, useState } from "react";
 
@@ -178,6 +179,7 @@ export default function App() {
   return (
     <>
       <header>
+        <Lamp />
         <a className="brand" href="#desk">
           <img
             src="/lowktejas-mark.svg"

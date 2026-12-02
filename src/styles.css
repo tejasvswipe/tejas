@@ -453,3 +453,27 @@ main:has(.intro)::before{top:5rem;left:-3%}.imaginary span{font-family:Georgia,s
   header nav a { flex:none; padding:.7rem .5rem; }
   .intro { gap:1rem; }
 }
+header {position:relative;padding-right:62px}
+.desk-lamp {position:absolute;right:0;top:0;width:55px;height:84px;padding:0;border:0;background:transparent;color:#645035;touch-action:none;z-index:3}
+.desk-lamp svg {width:100%;height:100%;overflow:visible}
+.desk-lamp:active svg {transform:translateY(2px)}
+.reading-shelf {margin-block:4rem;padding-block:2rem;border-top:3px solid currentColor}
+.reading-shelf>p {max-width:66ch}
+.reading-shelf h2 {font-family:Georgia,serif;font-size:clamp(2rem,5vw,4rem);line-height:1.05}
+.reading-shelf h2 em {font-size:.65em;font-weight:normal;white-space:nowrap}
+.shelf-books {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin:2rem 0}
+.shelf-books article {display:grid;grid-template-columns:minmax(80px,.62fr) 1fr;align-items:start;gap:1.2rem;padding:1rem 0;border-bottom:5px double #947b60}
+.shelf-books img,.cloth-cover {width:100%;height:auto;aspect-ratio:2/3;box-shadow:3px 4px 0 #3c2d2929}
+.cloth-cover {display:flex;flex-direction:column;justify-content:space-between;background:#254f49;color:#f7e8c3;padding:12% 10%;border-left:6px double #0004;font:600 clamp(1rem,2vw,1.8rem)/1.06 Georgia,serif}
+.cloth-cover span {font-size:.55em}.cloth-cover.red {background:#9b3432}.cloth-cover.gold {background:#d9ab64;color:#362a23}
+.shelf-books h3 {font:700 1.45rem/1.1 Georgia,serif;margin:0}
+.byline {font-size:.87rem}.shelf-books p {line-height:1.5}
+@media(max-width:720px){.shelf-books{grid-template-columns:1fr}.shelf-books article{grid-template-columns:minmax(88px,30%) 1fr}}
+@media(pointer:fine){html,body,a,button,.desk-lamp {cursor:url('/paw-cursor.png') 4 2,auto} input,textarea{cursor:text}}
+html[data-theme=dark] {color-scheme:dark;background:#192231;color:#e4e6df;--press-ink:#e4e6df;--paper-blue:#192231}
+html[data-theme=dark] :is(.brand-name,a,small,em,.desk-lamp){color:#c6d9ff}
+html[data-theme=dark] :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure,.math-margin,.search input){background:#273346;color:#e4e6df}
+html[data-theme=dark] .plot svg {background:#e1e8f4}
+html[data-theme=dark] :is(.button,nav a[aria-current],nav a:hover,.choices button[aria-pressed=true]){background:#ccd9f2;color:#192231}
+html[data-theme=dark] .logo-set a {color:#192231}
+@media print {.desk-lamp{display:none}}
