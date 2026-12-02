@@ -14,6 +14,13 @@ export function Geometry() {
     <figure className="plot">
       <small>FLRW GEOMETRY LAB</small>
       <h3>One radius. Three geometries.</h3>
+      <div className="choices">
+        {curves.map((c) => (
+          <button key={c.k} aria-pressed={c.k === k} onClick={() => setK(c.k)}>
+            {c.label}
+          </button>
+        ))}
+      </div>
       <svg
         role="img"
         aria-label="Circumference divided by two pi versus radial distance for three constant-curvature spaces"
@@ -56,23 +63,16 @@ export function Geometry() {
           <text x="30" y="176">
             0
           </text>
-          <text x="229" y="191">
+          <text x="232.5" textAnchor="middle" y="191">
             1
           </text>
-          <text x="312" y="191">
+          <text x="345" textAnchor="middle" y="191">
             1.6 χ
           </text>
         </g>
       </svg>
-      <div className="choices">
-        {curves.map((c) => (
-          <button key={c.k} aria-pressed={c.k === k} onClick={() => setK(c.k)}>
-            {c.label}
-          </button>
-        ))}
-      </div>
       <figcaption aria-live="polite">
-        C / 2π = {k === 1 ? "sin χ" : k === -1 ? "sinh χ" : "χ"}. Distances use
+        C / 2π = {k === 1 ? "sin χ" : k === -1 ? "sinh χ" : "χ"}. {k === 1 ? "The circle is smaller than in flat space." : k === -1 ? "The circle is larger than in flat space." : "Circumference grows in direct proportion to radius."} Distances use
         units of the curvature radius for the curved cases.
       </figcaption>
     </figure>
@@ -212,32 +212,21 @@ export function Home() {
     <>
       <section className="intro">
         <div>
-          <small>TEJASV SAHU / FIELD NOTES</small>
-          <h1 className="axis-title">Off the<br/><em>real axis.</em></h1>
-          <p className="axis-equation" aria-label="i equals the square root of negative one and differs from every real-valued mean">
-            i = √−1 ≠ x̄ <span>（x̄ ∈ ℝ）</span>
-          </p>
-          <p className="lede">
-            I’m Tejas. I’m in Class 10, I draw circuit boards, and I like
-            questions you can test with a model or a sheet of graph paper.
-          </p>
-          <a className="button" href="#projects">
-            Explore the projects
-          </a>{" "}
-          <a href="#research">Research notebook</a>
+          <h1 className="axis-title">How big is a circle in curved space?</h1>
+          <p className="lede">I’m Tejas. I draw circuit boards and build models to test questions like this one. Pick a geometry and compare circles of the same radius.</p>
         </div>
         <Geometry />
       </section>
       <LogoPlate />
       <section className="paper">
-        <small>FROM MY SCREENSHOTS</small>
-        <h2>On my screen</h2>
+
+        <h2>From my workbench</h2>
         <div className="screen-wall">
-          <figure><a href="#project/aswm-macropad"><img loading="lazy" src="/screen-notes/aswm-macropad.webp" alt="Sixteen keys and a rotary encoder in the enclosure render."/><span>Rizzpad // 16</span></a><figcaption>Sixteen keys and a rotary encoder in the enclosure render.</figcaption></figure>
-          <figure><a href="#project/dawnkey"><img loading="lazy" src="/screen-notes/dawnkey.webp" alt="Keypad alarm clock with its battery pod beside the case."/><span>Dawnkey</span></a><figcaption>Keypad alarm clock with its battery pod beside the case.</figcaption></figure>
-          <figure><a href="#project/piano"><img loading="lazy" src="/screen-notes/piano.webp" alt="A playable octave mapped to the computer keyboard."/><span>Browser piano</span></a><figcaption>A playable octave mapped to the computer keyboard.</figcaption></figure>
-          <figure><a href="#project/mit-pov-webos"><img loading="lazy" src="/screen-notes/mit-pov-webos.webp" alt="The opening screen of the simulated desktop."/><span>MIT POV OS</span></a><figcaption>The opening screen of the simulated desktop.</figcaption></figure>
-          <figure><a href="#project/neo-note"><img loading="lazy" src="/screen-notes/neo-note.webp" alt="The journal homepage with its pastel orbital illustration."/><span>Neonote</span></a><figcaption>The journal homepage with its pastel orbital illustration.</figcaption></figure>
+          <figure><a href="#project/aswm-macropad"><img loading="lazy" src="/screen-notes/aswm-macropad.webp" alt="Sixteen keys and a rotary encoder in the enclosure render."/><span>Explore the 16-key macropad</span></a></figure>
+          <figure><a href="#project/dawnkey"><img loading="lazy" src="/screen-notes/dawnkey.webp" alt="Keypad alarm clock with its battery pod beside the case."/><span>Dawnkey</span></a></figure>
+          <figure><a href="#project/piano"><img loading="lazy" src="/screen-notes/piano.webp" alt="A playable octave mapped to the computer keyboard."/><span>Browser piano</span></a></figure>
+          <figure><a href="#project/mit-pov-webos"><img loading="lazy" src="/screen-notes/mit-pov-webos.webp" alt="The opening screen of the simulated desktop."/><span>MIT POV OS</span></a></figure>
+          <figure><a href="#project/neo-note"><img loading="lazy" src="/screen-notes/neo-note.webp" alt="The journal homepage with its pastel orbital illustration."/><span>Neonote</span></a></figure>
         </div>
       </section>
       <div className="paper">

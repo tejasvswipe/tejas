@@ -57,6 +57,7 @@ function Revolt() {
         sensors and Arduino. I scoped the first intake station around secure
         collection and left robotic handling for a later design.
       </p>
+      <a className="button" href="https://www.revoltai.xyz/">Visit ReVolt AI</a>{" "}
       <a href="https://github.com/tejasvswipe/ewaste-revolt-ai">
         Explore the prototype on GitHub
       </a>
@@ -98,21 +99,7 @@ function Childhood() {
           </p>
         </article>
       </div>
-      <h2>The picture rail</h2>
-      <div className="frames">
-        {[
-          ["Letter of appreciation", "Reserved for my childhood letter"],
-          [
-            "Commonwealth essay competition",
-            "Participation certificate · scan to come",
-          ],
-        ].map(([a, b]) => (
-          <figure key={a}>
-            <span>{a}</span>
-            <figcaption>{b}</figcaption>
-          </figure>
-        ))}
-      </div>
+
     </>
   );
 }
@@ -193,11 +180,11 @@ export default function App() {
       <header>
         <a className="brand" href="#desk">
           <img
-            src="/original-wordmark.png"
-            width="90"
-            height="38"
-            alt="Tejas home"
-          />
+            src="/lowktejas-mark.svg"
+            width="34"
+            height="34"
+            alt=""
+          /><span className="brand-name">lowktejas</span>
         </a>
         <nav aria-label="Main navigation">
           {(Object.keys(pages) as (keyof typeof pages)[]).map((k) => (
