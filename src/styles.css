@@ -470,9 +470,9 @@ header {position:relative;padding-right:62px}
 .byline {font-size:.87rem}.shelf-books p {line-height:1.5}
 @media(max-width:720px){.shelf-books{grid-template-columns:1fr}.shelf-books article{grid-template-columns:minmax(88px,30%) 1fr}}
 @media(pointer:fine){html,body,a,button,.desk-lamp {cursor:url('/paw-cursor.png') 4 2,auto} input,textarea{cursor:text}}
-html[data-theme=dark] {color-scheme:dark;background:#301c26;color:#fff0ec;--press-ink:#fff0ec;--paper-blue:#301c26}
+html[data-theme=dark] {color-scheme:dark;background:#572649;color:#fff0ec;--press-ink:#fff0ec;--paper-blue:#572649}
 html[data-theme=dark] :is(.brand-name,a,small,em,.desk-lamp){color:#ffd2c8}
-html[data-theme=dark] :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure,.math-margin,.search input){background:#432833;color:#fff0ec}
+html[data-theme=dark] :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure,.math-margin,.search input){background:#48213e;color:#fff0ec}
 html[data-theme=dark] .plot svg {background:#ffe6dd}
 html[data-theme=dark] :is(.button,nav a[aria-current],nav a:hover,.choices button[aria-pressed=true]){background:#ffb6a6;color:#301c26}
 html[data-theme=dark] .logo-set a {color:#301c26}
@@ -483,17 +483,28 @@ html[data-theme=dark] .logo-set a {color:#301c26}
   body::before {
     content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
     background-image:url('/sparkle-paper.svg');
-    background-size:238px 201px;
-    opacity:.8;
+    background-size:300px 300px;
+    opacity:.84;
     animation:paper-shimmer 4s ease-in-out 1 alternate;
   }
   .brand-name { color:#512535; }
   html[data-theme=dark] .brand-name { color:#ffb6a6; }
 }
 @keyframes paper-shimmer {
-  0%,100% { opacity:.8; }
+  0%,100% { opacity:.84; }
   50% { opacity:.38; }
 }
 @media(prefers-reduced-motion:reduce) {
   body::before { animation:none; }
+}
+
+@media screen {
+  html[data-theme=dark] body::before { opacity:.46; animation:none; }
+  :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure,.logo-plate) {
+    background-image:linear-gradient(#fff1edcf,#fff1edcf),url('/sparkle-paper.svg');
+    background-size:auto,300px 300px;
+  }
+  html[data-theme=dark] :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure) {
+    background-image:linear-gradient(#48213ee0,#48213ee0),url('/sparkle-paper.svg');
+  }
 }
