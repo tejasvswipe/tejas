@@ -187,7 +187,7 @@ export function Project({ name }: { name: string }) {
 const marks = [
   {src: "mit.svg", name: "MIT", context: "MIT POV OS project", href: "#project/mit-pov-webos"},
   {src: "hack-club.svg", name: "Hack Club", context: "Stardance portfolio", href: "#project/tejas"},
-  {src: "revolt.webp", name: "ReVolt AI", context: "My company", href: "#revolt"},
+  {src: "revolt-clear.webp", name: "ReVolt AI", context: "Revolt AI", href: "#revolt"},
 ];
 
 function LogoPlate() {
