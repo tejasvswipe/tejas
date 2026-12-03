@@ -485,21 +485,21 @@ html[data-theme=dark] .logo-set a {color:#301c26}
     background-image:url('/sparkle-paper.svg');
     background-size:300px 300px;
     opacity:1;
-    animation:paper-shimmer 4s ease-in-out 1 alternate;
+    animation:paper-shimmer 4s ease-in-out infinite, glitter-drift 36s linear infinite;
   }
   .brand-name { color:#512535; }
   html[data-theme=dark] .brand-name { color:#ffb6a6; }
 }
 @keyframes paper-shimmer {
-  0%,100% { opacity:1; }
-  50% { opacity:.72; }
+  0%,100% { opacity:var(--glitter-peak,1); }
+  50% { opacity:var(--glitter-low,.72); }
 }
 @media(prefers-reduced-motion:reduce) {
   body::before { animation:none; }
 }
 
 @media screen {
-  html[data-theme=dark] body::before { opacity:.68; animation:none; }
+  html[data-theme=dark] body::before { --glitter-peak:.86; --glitter-low:.58; opacity:.8; }
   :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure,.logo-plate) {
     background-image:linear-gradient(#fff1edaa,#fff1edaa),url('/sparkle-paper.svg');
     background-size:auto,300px 300px;
@@ -521,3 +521,5 @@ html[data-theme=dark] .logo-set a { color:#fff4ee; }
 .logo-set img[src$="revolt-clear.webp"] { background:#000; padding:.2rem; }
 .desk-lamp { position:fixed; top:0; right:max(.35rem,calc((100vw - 1240px)/2)); z-index:5; }
 @media(max-width:650px){ .desk-lamp { position:absolute; right:0; } }
+
+@keyframes glitter-drift { to { background-position:300px -300px; } }
