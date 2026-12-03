@@ -516,7 +516,7 @@ html[data-theme=dark] .logo-set a {color:#301c26}
 .logo-set a { background:#fff; color:#161619; font-size:1.04rem; line-height:1.2; }
 
 .logo-set img { background:#fff; padding:.35rem; }
-.logo-set img[src$="revolt-clear.webp"] { background:#000; padding:.2rem; }
+.logo-set img[src$="revolt-clear.webp"] { padding:.2rem; }
 .desk-lamp { position:fixed; top:0; right:max(.35rem,calc((100vw - 1240px)/2)); z-index:5; }
 @media(max-width:650px){ .desk-lamp { position:absolute; right:0; } }
 
