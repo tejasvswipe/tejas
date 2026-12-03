@@ -58,7 +58,10 @@ function Revolt() {
         sensors and Arduino. I scoped the first intake station around secure
         collection and left robotic handling for a later design.
       </p>
-      <a className="button" href="https://www.revoltai.xyz/">Visit ReVolt AI</a>{" "}
+      <a className="revolt-cat-link" href="https://www.revoltai.xyz/" aria-label="Click me to visit ReVolt AI">
+        <span className="pointing-cat" aria-hidden="true"><img src="/bow-cat-cursor.png" alt="" /><span>☞</span></span>
+        <strong>Click me</strong>
+      </a>{" "}
       <a href="https://github.com/tejasvswipe/ewaste-revolt-ai">
         Explore the prototype on GitHub
       </a>

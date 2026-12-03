@@ -243,10 +243,24 @@ export function Home() {
         <p>I listen to parliamentary debates on <a href="https://sansadtv.nic.in/">Sansad TV</a>, Parliament’s official broadcaster. I follow the question, the minister’s reply and the follow-up to hear where they agree and what goes unanswered.</p>
         <div className="shelf-books">
           <article><img src="/manifesto.jpg" alt="Penguin Classics cover of The Communist Manifesto" loading="lazy" width="180" height="276" /><div><h3>The Communist Manifesto</h3><p className="byline">Karl Marx &amp; Friedrich Engels</p><p>A short argument about class and ownership. Its starting question still makes a useful margin note: who owns the tools, and who does the work?</p></div></article>
-          <article><div className="cloth-cover" aria-hidden="true">Nationalism<span>Rabindranath Tagore</span></div><div><h3>Nationalism</h3><p className="byline">Rabindranath Tagore</p><p>Tagore’s lectures ask what happens when loyalty to a nation starts to crowd out obligations to other people.</p></div></article>
-          <article><div className="cloth-cover red" aria-hidden="true">The ABCs of Socialism</div><div><h3>The ABCs of Socialism</h3><p className="byline">Edited by Bhaskar Sunkara</p><p>Short essays take up practical questions about democracy, work and how an economy could be organized.</p></div></article>
-          <article><div className="cloth-cover gold" aria-hidden="true">Annihilation of Caste</div><div><h3>Annihilation of Caste</h3><p className="byline">Read alongside · B. R. Ambedkar</p><p>An undelivered address on caste and social reform. Read it alongside Marx to ask what an account of inequality based on class alone leaves out.</p></div></article>
+          <article><img src="/books/tagore.webp" alt="" loading="lazy" /><div><h3>Nationalism</h3><p className="byline">Rabindranath Tagore</p><p>Tagore’s lectures ask what happens when loyalty to a nation starts to crowd out obligations to other people.</p></div></article>
+          <article><img src="/books/socialism.webp" alt="" loading="lazy" /><div><h3>The ABCs of Socialism</h3><p className="byline">Edited by Bhaskar Sunkara</p><p>Short essays take up practical questions about democracy, work and how an economy could be organized.</p></div></article>
+          <article><img src="/books/caste.webp" alt="" loading="lazy" /><div><h3>Annihilation of Caste</h3><p className="byline">Read alongside · B. R. Ambedkar</p><p>An undelivered address on caste and social reform. Read it alongside Marx to ask what an account of inequality based on class alone leaves out.</p></div></article>
         </div>
+        <h2>Physics &amp; fiction</h2>
+        <div className="shelf-books">
+          {[
+            ["gamow", "Thirty Years That Shook Physics", "George Gamow", "Gamow follows the arguments and experiments that gave quantum theory its start, with sketches of the people who worked it out."],
+            ["einstein", "Relativity: The Special and the General Theory", "Albert Einstein", "What would two people moving past each other measure? Einstein starts with trains and clocks and works his way toward curved space."],
+            ["kafka", "The Metamorphosis", "Franz Kafka", "Gregor Samsa wakes up transformed. The strangest part may be how quickly his family starts worrying about work, rent and the shut bedroom door."],
+          ].map(([cover, title, author, note]) => (
+            <article key={cover}>
+              <img src={`/books/${cover}.webp`} alt="" loading="lazy" />
+              <div><h3>{title}</h3><p className="byline">{author}</p><p>{note}</p></div>
+            </article>
+          ))}
+        </div>
+        <p><strong>And many more.</strong></p>
         <p>Elsewhere on my shelf: political biographies, including a life of Gandhi. I also write about these questions from a liberal ironist and Marxist perspective.</p>
       </section>
     </>
