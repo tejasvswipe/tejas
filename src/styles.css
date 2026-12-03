@@ -430,14 +430,14 @@ main:has(.intro)::before{top:5rem;left:-3%}.imaginary span{font-family:Georgia,s
   body:after { background: var(--press-ink); }
   a:focus-visible,button:focus-visible,input:focus-visible { outline: 3px solid #a91a66; outline-offset: 3px; }
 }
-.logo-plate {display:flex;align-items:stretch;margin-top:3rem;border-block:3px solid #161619;background:#ffede8}
+.logo-plate {display:flex;align-items:stretch;margin-top:3rem;border-block:3px solid #161619;background:#fff}
 .logo-window {flex:1;min-width:0;overflow:hidden}
 .logo-track {display:flex;width:max-content;animation:marks-slide 32s linear infinite}
 .logo-set {width:max(78vw,600px);display:flex;align-items:stretch}
 .logo-set a {flex:1;display:flex;align-items:center;justify-content:center;gap:.9rem;padding:1rem;border-right:1px solid #c3bdc2;color:#161619;font:650 .9rem/1.15 system-ui;text-decoration:none}
 .logo-set img {width:80px;height:56px;object-fit:contain}
 .logo-set span {max-width:8em}
-.logo-plate button {background:#161619;color:white;border:0;padding:.65rem;font:inherit;cursor:pointer}
+.logo-plate button {background:#fff;color:#161619;border:0;border-left:1px solid #c3bdc2;padding:.65rem;font:inherit;cursor:pointer}
 .logo-track[data-paused=true],.logo-window:hover .logo-track {animation-play-state:paused}
 .logo-window:focus-within .logo-track {animation:none}
 @keyframes marks-slide {to{transform:translateX(-50%)}}
@@ -498,7 +498,7 @@ html[data-theme=dark] .logo-set a {color:#301c26}
 
 @media screen {
   html[data-theme=dark] body::before { --glitter-peak:.86; --glitter-low:.58; opacity:.8; }
-  :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure,.logo-plate) {
+  :is(.plot,.notes article,.catalog article,.frames figure,.screen-wall figure) {
     background-image:linear-gradient(#fff1edaa,#fff1edaa),url('/sparkle-paper.svg');
     background-size:auto,300px 300px;
   }
@@ -513,9 +513,9 @@ html[data-theme=dark] .logo-set a {color:#301c26}
   }
 }
 
-.logo-set a { background:#190e17; color:#fff4ee; font-size:1.04rem; line-height:1.2; }
-html[data-theme=dark] .logo-set a { color:#fff4ee; }
-.logo-set img { background:#fff5f0; padding:.35rem; }
+.logo-set a { background:#fff; color:#161619; font-size:1.04rem; line-height:1.2; }
+
+.logo-set img { background:#fff; padding:.35rem; }
 .logo-set img[src$="revolt-clear.webp"] { background:#000; padding:.2rem; }
 .desk-lamp { position:fixed; top:0; right:max(.35rem,calc((100vw - 1240px)/2)); z-index:5; }
 @media(max-width:650px){ .desk-lamp { position:absolute; right:0; } }
